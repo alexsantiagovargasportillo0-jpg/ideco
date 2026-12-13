@@ -1,0 +1,6 @@
+{
+  "name": "Mi Portal",
+  "description": "Portal web moderno con registro de usuarios, inicio de sesión seguro, cierre de sesión y panel privado conectado a PostgreSQL de Neon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
